@@ -34,16 +34,16 @@ along with ao-fluent-html-servlet.  If not, see <https://www.gnu.org/licenses/>.
     title="@{documented.name}"
     description="@{documented.description}"
     datePublished="2019-10-28T07:26:00-05:00"
-    dateModified="2026-01-18T16:26:33Z"
+    dateModified="2026-12-03T18:03:24Z"
   >
     <core:child page="changelog.jspx" />
     <core:child page="apidocs/index.jspx" />
     <header>
       <ao:include
         page="/ao-badges/badges.inc.jspx"
-        arg.projectStatus="alpha"
-        arg.managementStatus="preview"
-        arg.packagingStatus="developmental"
+        arg.projectStatus="beta"
+        arg.managementStatus="production"
+        arg.packagingStatus="active"
         arg.javaseVersion="@{documented.javase.version}"
         arg.jakartaeeVersion="@{documented.javaee.version}"
         arg.semanticVersioning="2.0.0"
