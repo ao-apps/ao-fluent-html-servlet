@@ -1,0 +1,4 @@
+this-is-bump-root
+
+This is the legacy Java EE implementation of AO Fluent HTML Servlet.  This does not make semver guarantees and will stay 0.8.*
+even if includes MINOR updates.
